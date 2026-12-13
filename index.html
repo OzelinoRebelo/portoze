@@ -12,10 +12,12 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap">
 
-  <link rel="stylesheet" href="../CSS/style.css">
+  <!-- Estilos (CSS/style.css importa os demais arquivos) -->
+  <link rel="stylesheet" href="CSS/style.css">
 </head>
 <body>
 
+  <!-- ======== CAMADAS GLOBAIS (abertura, efeitos, cursor, fundo) ======== -->
   <div class="boot" id="boot" aria-hidden="true"><pre id="bootTxt"></pre></div>
   <canvas id="fx" aria-hidden="true"></canvas>
   <div class="ring" id="ring"></div>
@@ -25,6 +27,7 @@
   <div class="orb o1" aria-hidden="true"></div>
   <div class="orb o2" aria-hidden="true"></div>
 
+  <!-- ======== MENU ======== -->
   <nav class="nav">
     <a href="#inicio" class="logo"><span class="dot"></span>oze.dev</a>
     <div class="links">
@@ -42,6 +45,7 @@
 
   <main>
 
+    <!-- ======== INÍCIO ======== -->
     <section id="inicio" class="hero">
       <canvas id="net" aria-hidden="true"></canvas>
       <div class="hero-in">
@@ -76,6 +80,7 @@
       </div>
     </section>
 
+    <!-- ======== FAIXA DE TECNOLOGIAS ======== -->
     <div class="marquee" aria-hidden="true">
       <div class="track">
         <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git</span><span>GitHub</span><span>Análise de dados</span><span>Planilhas</span><span>Dashboards</span>
@@ -83,6 +88,7 @@
       </div>
     </div>
 
+    <!-- ======== 01 · SOBRE MIM ======== -->
     <section id="sobre" class="reveal">
       <h2><small>01 /</small> Sobre mim</h2>
       <div class="bento">
@@ -95,6 +101,7 @@
       </div>
     </section>
 
+    <!-- ======== 02 · SKILLS E ROADMAP ======== -->
     <section id="skills" class="reveal">
       <h2><small>02 /</small> Skills &amp; Roadmap</h2>
       <div class="bento">
@@ -131,6 +138,7 @@
       </div>
     </section>
 
+    <!-- ======== 03 · PROJETOS (cartões gerados por JavaScript/projects.js) ======== -->
     <section id="projetos" class="reveal">
       <h2><small>03 /</small> Projetos</h2>
       <p class="sub">Alguns trabalhos do meu GitHub. Cada cartão leva ao código.</p>
@@ -139,6 +147,7 @@
       <a class="btn" style="margin-top:22px" href="https://github.com/OzelinoRebelo?tab=repositories" target="_blank" rel="noopener">Ver todos os repositórios ↗</a>
     </section>
 
+    <!-- ======== 04 · CERTIFICADOS ======== -->
     <section id="certificados" class="reveal">
       <h2><small>04 /</small> Certificados</h2>
       <div class="tl">
@@ -147,6 +156,7 @@
       </div>
     </section>
 
+    <!-- ======== 05 · TERMINAL INTERATIVO (JavaScript/terminal.js) ======== -->
     <section id="terminal" class="reveal">
       <h2><small>05 /</small> Terminal interativo</h2>
       <p class="sub">Converse com meu terminal: digite um comando ou clique em um deles.</p>
@@ -158,6 +168,7 @@
       <div class="cmds" id="cmds"></div>
     </section>
 
+    <!-- ======== CONTATO ======== -->
     <section id="contato" class="reveal cta">
       <div class="glass spot">
         <h2>Vamos construir algo <em>juntos</em>?</h2>
@@ -174,12 +185,13 @@
 
   <footer>© 2026 Ozelino Rebelo · HTML, CSS e JavaScript puros</footer>
 
-  <script src="../JavaScript/data.js"></script>
-  <script src="../JavaScript/fx.js"></script>
-  <script src="../JavaScript/cursor.js"></script>
-  <script src="../JavaScript/intro.js"></script>
-  <script src="../JavaScript/ui.js"></script>
-  <script src="../JavaScript/projects.js"></script>
-  <script src="../JavaScript/terminal.js"></script>
+  <!-- Scripts (a ordem importa: data.js vem primeiro) -->
+  <script src="JavaScript/data.js"></script>
+  <script src="JavaScript/fx.js"></script>
+  <script src="JavaScript/cursor.js"></script>
+  <script src="JavaScript/intro.js"></script>
+  <script src="JavaScript/ui.js"></script>
+  <script src="JavaScript/projects.js"></script>
+  <script src="JavaScript/terminal.js"></script>
 </body>
 </html>
