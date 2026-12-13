@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Ozelino Rebelo — Desenvolvimento Web · Ciência da Computação</title>
+  <meta name="claude:search" content="Portfólio futurista de um estudante de Ciência da Computação focado em desenvolvimento web, com HTML5, CSS3, JavaScript, Git e GitHub e experiência com dados e dashboards. Visual escuro com partículas, vidro translúcido, terminal interativo e roteiro rumo a full stack. Tema claro e escuro.">
+  <meta name="description" content="Portfólio de Ozelino Rebelo, estudante de Ciência da Computação com foco em desenvolvimento web.">
+
+  <!-- Fontes -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap">
+
+  <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+  <div class="boot" id="boot" aria-hidden="true"><pre id="bootTxt"></pre></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div class="ring" id="ring"></div>
+  <div class="cdot" id="cdot"></div>
+  <div class="progress" id="progress"></div>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <div class="orb o1" aria-hidden="true"></div>
+  <div class="orb o2" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <a href="#inicio" class="logo"><span class="dot"></span>oze.dev</a>
+    <div class="links">
+      <a href="#sobre">Sobre</a>
+      <a href="#skills">Skills</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#certificados">Certificados</a>
+      <a href="#terminal">Terminal</a>
+    </div>
+    <div class="navr">
+      <button id="theme" class="icon" aria-label="Alternar tema">◐</button>
+      <a class="pill" href="#contato">Contato</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <section id="inicio" class="hero">
+      <canvas id="net" aria-hidden="true"></canvas>
+      <div class="hero-in">
+        <div class="hero-l">
+          <span class="badge"><i></i> Aberto a estágio e oportunidades</span>
+          <h1 id="name"><span data-scramble>Ozelino</span><br><em data-scramble>Rebelo</em></h1>
+          <p class="type"><span class="mono">&gt;</span> construindo <span id="typed"></span><span class="caret">▍</span></p>
+          <p class="lead">Estudante de Ciência da Computação com foco em desenvolvimento web. Interfaces limpas, código organizado e olhar analítico para dados.</p>
+          <div class="btns">
+            <a class="btn fill" href="#projetos">Ver projetos →</a>
+            <a class="btn" href="https://github.com/OzelinoRebelo" target="_blank" rel="noopener">GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="hero-r">
+          <div class="win tilt">
+            <div class="bar"><i></i><i></i><i></i><span>ozelino.js</span></div>
+<pre><span class="k">const</span> <span class="v">ozelino</span> = {
+  <span class="p">curso</span>: <span class="s">"Ciência da Computação"</span>,
+  <span class="p">foco</span>: <span class="s">"Desenvolvimento Web"</span>,
+  <span class="p">stack</span>: [<span class="s">"HTML5"</span>, <span class="s">"CSS3"</span>, <span class="s">"JavaScript"</span>],
+  <span class="p">versionamento</span>: <span class="s">"Git + GitHub"</span>,
+  <span class="p">dados</span>: <span class="s">"análise &amp; dashboards"</span>,
+  <span class="p">próximoPasso</span>: <span class="s">"Full Stack"</span> <span class="c">// 🚀</span>
+};</pre>
+          </div>
+          <span class="float f1" style="--d:26">HTML5</span>
+          <span class="float f2" style="--d:-18">CSS3</span>
+          <span class="float f3" style="--d:34">JS</span>
+          <span class="float f4" style="--d:-30">Git</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="track">
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git</span><span>GitHub</span><span>Análise de dados</span><span>Planilhas</span><span>Dashboards</span>
+        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Git</span><span>GitHub</span><span>Análise de dados</span><span>Planilhas</span><span>Dashboards</span>
+      </div>
+    </div>
+
+    <section id="sobre" class="reveal">
+      <h2><small>01 /</small> Sobre mim</h2>
+      <div class="bento">
+        <article class="glass spot wide">
+          <p>Estudante de Ciência da Computação com foco em desenvolvimento web. Venho desenvolvendo projetos acadêmicos e pessoais para praticar a construção e a organização de páginas e interfaces com HTML5 e CSS3, além de utilizar Git e GitHub no controle de versão.</p>
+          <p>Também possuo experiência profissional com organização, validação e análise de dados, planilhas e dashboards. Tenho perfil analítico, organizado e proativo, com interesse em ampliar meus conhecimentos e evoluir na área de tecnologia.</p>
+        </article>
+        <article class="glass spot"><span class="big">🎓</span><h3>Ciência da Computação</h3><p>Base sólida para evoluir em tecnologia.</p></article>
+        <article class="glass spot"><span class="big">📊</span><h3>Dados na prática</h3><p>Validação, análise, planilhas e dashboards.</p></article>
+      </div>
+    </section>
+
+    <section id="skills" class="reveal">
+      <h2><small>02 /</small> Skills &amp; Roadmap</h2>
+      <div class="bento">
+        <article class="glass spot">
+          <span class="tagm">Front-end</span><h3>HTML5 · CSS3</h3>
+          <p>Páginas semânticas, organizadas e responsivas.</p>
+          <div class="mrow"><div class="meter"><b style="--w:100%"></b></div><span class="pct" data-to="100">0%</span></div>
+        </article>
+        <article class="glass spot">
+          <span class="tagm">Front-end</span><h3>JavaScript</h3>
+          <p>Interações, eventos e manipulação do DOM.</p>
+          <div class="mrow"><div class="meter"><b style="--w:45%"></b></div><span class="pct" data-to="45">0%</span></div>
+        </article>
+        <article class="glass spot">
+          <span class="tagm">Versionamento</span><h3>Git &amp; GitHub</h3>
+          <p>Commits, repositórios locais e remotos. Certificado Rocketseat.</p>
+          <div class="mrow"><div class="meter"><b style="--w:60%"></b></div><span class="pct" data-to="60">0%</span></div>
+        </article>
+        <article class="glass spot">
+          <span class="tagm">Dados</span><h3>Planilhas &amp; Dashboards</h3>
+          <p>Organização, validação e análise de dados.</p>
+          <div class="mrow"><div class="meter"><b style="--w:75%"></b></div><span class="pct" data-to="75">0%</span></div>
+        </article>
+        <article class="glass spot wide road">
+          <span class="tagm">Roadmap → Full Stack</span>
+          <ol>
+            <li class="done"><b>Front-end base</b><small>HTML5 · CSS3</small></li>
+            <li class="now"><b>JavaScript</b><small>em evolução</small></li>
+            <li><b>Back-end</b><small>Node.js · APIs</small></li>
+            <li><b>Banco de dados</b><small>SQL</small></li>
+            <li><b>Deploy</b><small>Full Stack</small></li>
+          </ol>
+        </article>
+      </div>
+    </section>
+
+    <section id="projetos" class="reveal">
+      <h2><small>03 /</small> Projetos</h2>
+      <p class="sub">Alguns trabalhos do meu GitHub. Cada cartão leva ao código.</p>
+      <div class="filters" id="filters"></div>
+      <div class="bento proj" id="projGrid"></div>
+      <a class="btn" style="margin-top:22px" href="https://github.com/OzelinoRebelo?tab=repositories" target="_blank" rel="noopener">Ver todos os repositórios ↗</a>
+    </section>
+
+    <section id="certificados" class="reveal">
+      <h2><small>04 /</small> Certificados</h2>
+      <div class="tl">
+        <article class="glass spot"><span class="tagm">22 · 08 · 2026 — Rocketseat</span><h3>O básico de Git e GitHub</h3><p>Micro-certificado de 1h: comandos básicos, repositórios locais e remotos, commits e controle de versão.</p></article>
+        <article class="glass spot"><span class="tagm">25 · 09 · 2026 — Google Cloud</span><h3>Capacita+: Construa com o Gemini</h3><p>Evento híbrido de 2h em parceria com instituições de ensino superior.</p></article>
+      </div>
+    </section>
+
+    <section id="terminal" class="reveal">
+      <h2><small>05 /</small> Terminal interativo</h2>
+      <p class="sub">Converse com meu terminal: digite um comando ou clique em um deles.</p>
+      <div class="win termwin">
+        <div class="bar"><i></i><i></i><i></i><span>visitante@oze.dev — zsh</span></div>
+        <div id="out" class="out" aria-live="polite"></div>
+        <div class="tline"><span class="k">❯</span><input id="ti" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Digite um comando" placeholder="digite help"></div>
+      </div>
+      <div class="cmds" id="cmds"></div>
+    </section>
+
+    <section id="contato" class="reveal cta">
+      <div class="glass spot">
+        <h2>Vamos construir algo <em>juntos</em>?</h2>
+        <p>Procuro estágio e oportunidades para crescer em desenvolvimento web. Me chame por onde preferir:</p>
+        <div class="socials">
+          <a class="social" href="https://github.com/OzelinoRebelo" target="_blank" rel="noopener"><span class="si">GH</span><b>GitHub</b><small>@OzelinoRebelo</small></a>
+          <a class="social" href="https://www.linkedin.com/in/ozelinorebelo" target="_blank" rel="noopener"><span class="si">in</span><b>LinkedIn</b><small>/in/ozelinorebelo</small></a>
+          <a class="social" href="https://www.instagram.com/oze_rebeloo" target="_blank" rel="noopener"><span class="si">IG</span><b>Instagram</b><small>@oze_rebeloo</small></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>© 2026 Ozelino Rebelo · HTML, CSS e JavaScript puros</footer>
+
+  <script src="../JavaScript/data.js"></script>
+  <script src="../JavaScript/fx.js"></script>
+  <script src="../JavaScript/cursor.js"></script>
+  <script src="../JavaScript/intro.js"></script>
+  <script src="../JavaScript/ui.js"></script>
+  <script src="../JavaScript/projects.js"></script>
+  <script src="../JavaScript/terminal.js"></script>
+</body>
+</html>

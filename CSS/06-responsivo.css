@@ -1,0 +1,19 @@
+@media (max-width: 860px) {
+  section { padding: 60px 0; }
+  .hero-in { grid-template-columns: 1fr; }
+  .hero-r { margin-top: 20px; }
+  .links { display: none; }
+  #sobre .bento { grid-template-columns: 1fr; }
+  .f3, .f4 { display: none; }
+}
+
+
+@media (hover: none), (pointer: coarse) {
+  .ring, .cdot { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+  .reveal, .reveal .glass { opacity: 1; transform: none; }
+  .meter b { width: var(--w); }
+}

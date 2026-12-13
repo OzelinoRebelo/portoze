@@ -1,0 +1,103 @@
+
+:root {
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(76px + env(safe-area-inset-top, 0px));
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  background: var(--nav);
+  backdrop-filter: blur(14px);
+  z-index: 60;
+}
+
+a { color: inherit; }
+main { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+section { padding: 84px 0; }
+
+
+.mono, .tagm, .win, .badge, .marquee { font-family: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace; }
+
+h1 {
+  font-size: clamp(3.2rem, 11vw, 6.8rem);
+  line-height: .95;
+  margin: 18px 0;
+  letter-spacing: -.045em;
+}
+h1 em {
+  font-style: normal;
+  background: linear-gradient(90deg, var(--a), var(--b), var(--c), var(--a));
+  background-size: 250%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shine 7s linear infinite;
+}
+
+h2 {
+  font-size: clamp(2rem, 5.5vw, 3.2rem);
+  letter-spacing: -.03em;
+  margin: 0 0 30px;
+  line-height: 1.1;
+}
+h2 small {
+  display: block;
+  font: 700 .85rem "JetBrains Mono", monospace;
+  color: var(--b);
+  margin-bottom: 8px;
+  letter-spacing: .1em;
+}
+.sub { color: var(--muted); margin: -14px 0 26px; }
+
+
+.grid-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background-image:
+    linear-gradient(var(--gridc) 1px, transparent 1px),
+    linear-gradient(90deg, var(--gridc) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse at 50% 20%, #000 20%, transparent 75%);
+  mask-image: radial-gradient(ellipse at 50% 20%, #000 20%, transparent 75%);
+}
+.orb {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(110px);
+  z-index: -1;
+  opacity: .35;
+  animation: drift 20s ease-in-out infinite alternate;
+}
+.o1 { width: 50vmax; height: 50vmax; background: var(--a); top: -18%; left: -12%; }
+.o2 { width: 42vmax; height: 42vmax; background: var(--b); bottom: -18%; right: -12%; animation-delay: -9s; opacity: .25; }
+
+
+.progress {
+  position: fixed;
+  top: env(safe-area-inset-top, 0px);
+  left: 0;
+  height: 3px;
+  width: 0;
+  background: linear-gradient(90deg, var(--a), var(--b), var(--c));
+  z-index: 70;
+}
